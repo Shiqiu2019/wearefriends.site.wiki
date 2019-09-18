@@ -1,1 +1,1 @@
-sidebar content 
+关于开发的记录，还有些杂七杂八的
