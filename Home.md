@@ -5,4 +5,5 @@ Welcome to the wearefriends.site wiki!
 
 ## wiki导航
 * [使用网站之前必知（To Users）](https://github.com/Shiqiu2019/wearefriends.site/wiki/To-Users)
-* [联系方式](https://github.com/Shiqiu2019/wearefriends.site/wiki/Contact)
+* [联系方式(Contact)](https://github.com/Shiqiu2019/wearefriends.site/wiki/Contact)
+* [参考(Reference)](https://github.com/Shiqiu2019/wearefriends.site/wiki/Reference)
