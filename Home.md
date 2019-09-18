@@ -1,7 +1,7 @@
 Welcome to the wearefriends.site wiki!
 关于开发还有杂七杂八的一些东西
 
-网址： [wearefriends.site](wearefriends.site)
+网址： wearefriends.site
 
 ## wiki导航
 * [网站介绍(Intro)](https://github.com/Shiqiu2019/wearefriends.site/wiki/Intro)
