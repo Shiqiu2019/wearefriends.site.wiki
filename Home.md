@@ -1,6 +1,6 @@
-Welcome to the wearefriends.site wiki!
-网站简而言之就是苏州同城交友网站
-关于开发还有杂七杂八的一些东西
+Welcome to the wearefriends.site wiki!<br>
+网站简而言之就是苏州同城交友网站 <br>
+关于开发还有杂七杂八的一些东西<br>
 
 网址： wearefriends.site
 
